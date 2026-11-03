@@ -1,12 +1,12 @@
 {
   "dbt": {
-    "version": "2.1.0a2",
+    "version": "2.1.0a3",
     "url": "https://public.cdn.getdbt.com/fs/cli/fs",
     "hashes": {
-      "x86_64-unknown-linux-gnu": "sha256-4/FP+FeovCarB+GAdEqFIX2+YYPm0BaRACmdtv5BvjQ=",
-      "aarch64-unknown-linux-gnu": "sha256-DhHObwoWXByuPGLN9/VGcTuwKEkdQVSbXS9hn1hPscM=",
-      "x86_64-apple-darwin": "sha256-AZry7e+rFNPPz+xRlyEznz/xSGCdYOLw5tFvMn7TcOE=",
-      "aarch64-apple-darwin": "sha256-kbezqKa6re72PhR9uAl/wEp6gapCOuH/re/PYRsGcdA="
+      "x86_64-unknown-linux-gnu": "sha256-tO5Wvj43+3EYXQyndQnvFi/8TF77B/ouDYayHQYz12U=",
+      "aarch64-unknown-linux-gnu": "sha256-kA2p/8VOR9N5ZjIv3v1saEzRv+NOWGRX7SNjqF48GDA=",
+      "x86_64-apple-darwin": "sha256-RL/SEzEltRGyhIKvzmYGzaCBbuNcL1oiRXFiGwHMQjo=",
+      "aarch64-apple-darwin": "sha256-IgtL0WsDn5QQhApRy632zo4+h5K7iz2YV6ZzoM9rhJw="
     }
   },
   "lsp": {
